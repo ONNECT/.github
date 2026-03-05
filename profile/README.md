@@ -1,2 +1,3 @@
-# .github
-(주)ONNECT
+# (주)ONNECT
+
+Payments Gateway
